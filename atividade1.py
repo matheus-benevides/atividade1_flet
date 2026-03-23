@@ -23,7 +23,7 @@ def main(page: ft.Page):
             height=175,
         ),
         ft.Button(
-            content="Clique Aqui",
+            content="Exibir Nome do Personagem",
             on_click=show_info,
             bgcolor="BLUE",
             color="WHITE",
